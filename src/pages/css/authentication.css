@@ -1,0 +1,160 @@
+/* General Container */
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+  background-image: url('../../images/bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Auth Card */
+.auth-card {
+  background-color: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+  width: 100%;
+  max-width: 400px;
+  min-height: 480px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transition: transform 0.3s ease;
+}
+
+.auth-card:hover {
+  transform: translateY(-3px);
+}
+
+/* Logo */
+.signup-image {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 1.2rem;
+  border: 3px solid #ff7f50;
+}
+
+/* Form Layout */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Field Styling */
+.auth-field {
+  text-align: left;
+}
+
+.auth-field label {
+  font-size: 0.95rem;
+  color: #063970;
+  margin-bottom: 0.25rem;
+  display: block;
+}
+
+.auth-field input {
+  width: 90%;
+  padding: 0.7rem 0.9rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: #fefefe;
+  color: #222;
+  transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.auth-field input:focus {
+  border-color: #063970;
+  background-color: #f9f9f9;
+  outline: none;
+}
+
+/* Error Text */
+.error-text {
+  color: #e63946;
+  font-size: 0.9rem;
+  text-align: left;
+  margin-top: -0.3rem;
+}
+
+/* Admin Approval Text */
+.admin-status {
+  color: #2e8b57;
+  font-size: 0.9rem;
+  text-align: left;
+  margin-bottom: 0.5rem;
+}
+
+/* Submit Button */
+.auth-button {
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: white;
+  background-color: #063970;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.auth-button:hover {
+  background-color: #063970;
+  transform: scale(1.04);
+}
+
+/* Bottom Links */
+.auth-text {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.auth-link {
+  color: #063970;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-link:hover {
+  text-decoration: underline;
+  color: #063970;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .auth-card {
+    padding: 1.8rem;
+    min-height: 450px;
+  }
+
+  .signup-image {
+    width: 80px;
+    height: 80px;
+  }
+}
+
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 1.2rem;
+    min-height: auto;
+  }
+
+  .auth-button {
+    font-size: 0.95rem;
+  }
+
+  .auth-text {
+    font-size: 0.85rem;
+  }
+}

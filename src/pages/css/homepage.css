@@ -1,0 +1,133 @@
+/* Reset */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  box-sizing: border-box;
+  background-image: url('../../images/bg.jpg'); /* Adjust path if needed */
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* Navbar styling */
+.navbar {
+  background-color: #063970;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  transition: background-color 0.4s ease, padding 0.3s ease, box-shadow 0.3s ease;
+}
+
+.navbar:hover {
+  background-color: #052c5b;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.navbar .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ff7f50;
+  transition: color 0.3s ease;
+}
+
+.navbar .logo:hover {
+  color: #ffaa88;
+}
+
+.navbar .nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.navbar .nav-link {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 20px;
+  background-color: transparent;
+  border: 1px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+  color: #fff;
+  background-color: white;
+  border-color: white;
+  transform: scale(1.05);
+  text-decoration: none;
+  color: black;
+}
+
+/* Main container */
+.factory-intro-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 20px;
+  min-height: calc(100vh - 60px);
+}
+
+/* Centered content box */
+.factory-intro-content {
+  background-color: rgba(255, 255, 255, 0.85);
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  max-width: 700px;
+  width: 100%;
+  color: #333;
+  backdrop-filter: blur(6px);
+  transition: transform 0.3s ease;
+}
+
+.factory-intro-content:hover {
+  transform: translateY(-4px);
+}
+
+.factory-intro-content h1 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+  color: #063970;
+}
+
+.factory-intro-content p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.explore-btn {
+  background-color: #063970;
+  color: white;
+  padding: 12px 30px;
+  text-decoration: none;
+  font-size: 1rem;
+  border-radius: 25px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.explore-btn:hover {
+  background-color: #063970;
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .factory-intro-content h1 {
+    font-size: 2rem;
+  }
+
+  .factory-intro-content p {
+    font-size: 1rem;
+  }
+
+  .explore-btn {
+    padding: 10px 24px;
+    font-size: 0.95rem;
+  }
+}

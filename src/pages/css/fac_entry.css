@@ -1,0 +1,159 @@
+/* Reset */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  box-sizing: border-box;
+  background-image: url('../../images/bg.jpg'); /* Adjust path if needed */
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* Navbar styling */
+.navbar {
+  background-color: #063970;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  transition: background-color 0.4s ease, padding 0.3s ease, box-shadow 0.3s ease;
+}
+
+.navbar:hover {
+  background-color: #052c5b;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.navbar .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ff7f50;
+  transition: color 0.3s ease;
+}
+
+.navbar .logo:hover {
+  color: #ffaa88;
+}
+
+.navbar .nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.navbar .nav-link {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 20px;
+  background-color: transparent;
+  border: 1px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+  background-color: white;
+  color: black;
+  border-color: white;
+  transform: scale(1.05);
+}
+
+/* Admin Factory Form Container */
+.admin-factory-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 20px;
+  min-height: calc(100vh - 60px);
+}
+
+/* Form Box */
+.admin-factory-form {
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 40px;
+  border-radius: 15px;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(4px);
+  transition: transform 0.3s ease;
+}
+
+.admin-factory-form:hover {
+  transform: translateY(-4px);
+}
+
+.admin-factory-form h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #063970;
+}
+
+.admin-factory-form label {
+  display: block;
+  margin: 15px 0 5px;
+  font-weight: bold;
+  color: #333;
+}
+
+.admin-factory-form input,
+.admin-factory-form textarea,
+.admin-factory-form select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+.admin-factory-form input[type="file"] {
+  background-color: white;
+  padding: 8px;
+}
+
+.admin-factory-form button {
+  background-color: #063970;
+  color: white;
+  padding: 12px;
+  width: 100%;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  margin-top: 10px;
+}
+
+.admin-factory-form button:hover {
+  background-color: #052c5b;
+  transform: scale(1.02);
+}
+
+/* Success/Error Message */
+.admin-factory-form .success,
+.admin-factory-form .error {
+  margin-top: 15px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.success {
+  color: green;
+}
+
+.error {
+  color: red;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .admin-factory-form {
+    padding: 30px 20px;
+  }
+
+  .admin-factory-form h2 {
+    font-size: 1.8rem;
+  }
+}

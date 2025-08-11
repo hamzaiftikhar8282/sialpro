@@ -1,0 +1,69 @@
+.about-container {
+  padding: 40px 20px;
+  background: rgba(255, 255, 255, 0.95);
+  min-height: 100vh;
+}
+
+.page-heading {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #063970;
+  margin-bottom: 30px;
+}
+
+.about-section {
+  margin-bottom: 40px;
+}
+
+.section-title {
+  font-size: 1.8rem;
+  color: #052c5b;
+  margin-bottom: 20px;
+  border-left: 6px solid #ff7f50;
+  padding-left: 10px;
+}
+
+.about-text {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #333;
+}
+
+.team-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding-top: 10px;
+}
+
+.team-card {
+  background-color: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  width: 200px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+}
+
+.team-image {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.team-name {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #333;
+}
+
+.team-role {
+  font-size: 0.9rem;
+  color: #555;
+}
